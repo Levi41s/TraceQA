@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TraceQA · 知识工作台</title>
+<link rel="icon" href="/logo.svg"><link rel="stylesheet" href="/ui.css"><script defer src="/ui.js"></script></head>
+<body><aside><div class="brand"><img src="/logo.svg" alt="">Trace<span>QA</span></div>
+<button id="new" class="primary"><i data-i="plus"></i>新建问答</button>
+<nav><button data-tab="qa" class="on"><i data-i="msg"></i>知识问答</button><button data-tab="docs"><i data-i="book"></i>文档库<b id="count"></b></button><button data-tab="lab"><i data-i="plot"></i>检索实验</button></nav>
+<div class="recents">最近问答<button id="clear" aria-label="清空问答" title="清空问答"><i data-i="trash"></i></button></div><div id="history"></div>
+<div class="foot"><i data-i="disk"></i><div>本地工作区<small>SQLite · 最多保存 30 条</small></div></div></aside>
+<main><header><span class="mobile">TraceQA</span><span id="place">知识问答</span><span class="status" id="status"></span></header>
+<section id="qa">
+<div id="intro"><div class="eyebrow"><u></u> TRACEQA &nbsp; / &nbsp; RESEARCH DESK</div><h1>从资料中找到答案<span>。</span></h1>
+<p id="overview"></p></div>
+<div id="result" hidden></div>
+<form id="form">
+<div class="pad"><textarea id="query" rows="3" maxlength="600" required placeholder="输入问题，例如：TLB 未命中一定会缺页吗？" aria-label="提问"></textarea></div>
+<div class="tools"><label><i data-i="book"></i><select id="scope" aria-label="检索范围"></select></label>
+<label><i data-i="tune"></i><select id="mode" aria-label="检索方法"><option value="hybrid">词项融合</option><option value="bm25">BM25</option><option value="tfidf">TF-IDF</option></select></label>
+<label><select id="k" aria-label="返回数量"><option value="1">Top 1</option><option value="3">Top 3</option><option value="5" selected>Top 5</option><option value="8">Top 8</option></select></label>
+<button id="send" class="send" type="submit" aria-label="发送问题"><i data-i="up"></i></button></div></form>
+<div class="under">
+<div class="switch" role="group" aria-label="问答模式">
+<button data-strategy="local" class="chosen">本地摘录</button>
+<button data-strategy="strict">严格 RAG</button>
+<button data-strategy="smart">智能 RAG</button>
+<button data-strategy="direct">纯大模型</button>
+</div><small id="notice"></small></div>
+<p class="runtime" id="runtime" hidden></p>
+<div id="demos"><h3>试试这些问题</h3><div id="examples" class="grid"></div></div>
+</section>
+<section id="docs" hidden><div class="eyebrow">01 &nbsp; / &nbsp; COLLECTION</div><h2>文档库</h2><p>文档按标题或 PDF 页码切分。数据库仅保存提取的文字和来源。</p>
+<label id="drop"><i data-i="upload"></i><strong>点击选择文件，或拖放到这里</strong><small>PDF 文本版、Markdown、UTF-8 TXT · 单份不超过 12 MB</small><input type="file" accept=".md,.txt,.pdf" id="files" multiple></label>
+<div class="row"><h3 id="total"></h3><button class="link" id="restore">恢复示例文档</button></div><div id="list"></div></section>
+<section id="lab" hidden><div class="eyebrow">02 &nbsp; / &nbsp; BENCHMARK</div><h2>检索实验</h2><p>固定使用内置 408 笔记与自建开发题。结果来自离线评测，与个人上传的文档无关。</p>
+<div class="row"><select id="variant" aria-label="分块"><option value="base">标准分块 · 420 / 64</option><option value="short">短分块 · 72 / 16</option></select><a id="csv" download="traceqa-results.csv">下载逐题 CSV ↓</a></div>
+<div id="metrics"></div></section></main>
+<div id="toast" role="status" hidden></div>
+</body></html>

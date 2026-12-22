@@ -1,0 +1,101 @@
+{
+  "chunks": 40,
+  "size": 420,
+  "overlap": 64,
+  "methods": [
+    {
+      "mode": "bm25",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.90625,
+      "r5": 0.90625,
+      "mrr": 0.890625,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 0.09715
+    },
+    {
+      "mode": "tfidf",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.9375,
+      "r5": 0.96875,
+      "mrr": 0.9072916666666667,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 0.09235
+    },
+    {
+      "mode": "hybrid",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.90625,
+      "r5": 0.96875,
+      "mrr": 0.903125,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 0.12054999999999999
+    },
+    {
+      "mode": "dense",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.84375,
+      "r3": 0.90625,
+      "r5": 0.90625,
+      "mrr": 0.8697916666666666,
+      "direct": 1,
+      "paraphrase": 0.6875,
+      "reject": 6,
+      "missed": 5,
+      "median": 4.21975
+    },
+    {
+      "mode": "bge",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.875,
+      "r5": 0.9375,
+      "mrr": 0.8875,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 3.86985
+    },
+    {
+      "mode": "rerank",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.9375,
+      "r3": 0.9375,
+      "r5": 0.96875,
+      "mrr": 0.9453125,
+      "direct": 1,
+      "paraphrase": 0.875,
+      "reject": 7,
+      "missed": 5,
+      "median": 32.7238
+    }
+  ],
+  "runtime": {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "dtype": "fp16",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.17.0",
+    "faiss": "1.13.2",
+    "embedding": "BAAI/bge-small-zh-v1.5",
+    "reranker": "BAAI/bge-reranker-base"
+  }
+}

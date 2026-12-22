@@ -1,0 +1,40 @@
+direct	死锁与必要条件	死锁的四个必要条件是什么？
+direct	缺页中断	缺页中断后会重新执行原来那条指令吗？
+direct	页面置换与 Belady 异常	哪个页面置换算法可能出现 Belady 异常？
+direct	时间片轮转调度	时间片轮转调度中时间片太短有什么坏处？
+direct	Cache 地址划分	Cache 的组索引和块内偏移位数怎么算？
+direct	TLB 与页表	TLB 未命中是否必然缺页？
+direct	补码与溢出	如何判断补码加法溢出？
+direct	DMA 传送	DMA 传送怎样减轻 CPU 负担？
+direct	循环队列判满	循环队列判满的表达式是什么？
+direct	广度优先遍历	广度优先遍历用哪种数据结构？
+direct	KMP 字符串匹配	KMP 失配时主串指针需要回退吗？
+direct	归并排序	归并排序如何保证稳定性？
+direct	TCP 三次握手	TCP 第三次握手的作用是什么？
+direct	TCP 流量控制	TCP 流量控制里的 rwnd 是什么？
+direct	DNS 解析	DNS 解析的结果能缓存多久？
+direct	ARP 地址解析	跨网段访问时 ARP 要查询谁？
+paraphrase	死锁与必要条件	多个进程互相占用对方需要的资源，导致所有进程都无法继续执行，这是什么现象？
+paraphrase	银行家算法	找不到让所有任务依次拿到资源的顺序，就一定互相卡住了吗？
+paraphrase	进程与线程	同一个进程里哪些内存是共用的，谁有独立的栈？
+paraphrase	生产者与消费者	有界缓冲里的三个计数器开始时各设多少？
+paraphrase	Cache 的局部性	为什么顺序扫描数组往往比大步跳着读更快？
+paraphrase	流水线的数据冒险	读完内存马上用这个值，有旁路为何还得等一拍？
+paraphrase	大端与小端	最低有效字节存在最小地址属于哪一种排列？
+paraphrase	写回与直写	缓存行被改过，什么时候才送到下一层？
+paraphrase	Dijkstra 最短路径	边的代价可以小于零时，贪心地确定距离还可靠吗？
+paraphrase	拓扑排序	有先修关系的一组课怎么判断能不能排完？
+paraphrase	哈夫曼树	为什么构造最优二叉树每轮要先取两个最轻的节点？
+paraphrase	快速排序	每次选到最小元素当枢轴时，运行时间会退化成多少？
+paraphrase	TIME_WAIT 状态	主动断开连接后为什么还要等两倍报文生存期？
+paraphrase	最长前缀匹配	一台路由器有好几条记录都能到目的地址，该挑哪条？
+paraphrase	传输时延与传播时延	把带宽翻倍会让信号在光纤里跑得更快吗？
+paraphrase	UDP 与 TCP	哪种传输协议能保留一条消息的边界？
+outside	-	郑州明天的天气如何？
+outside	-	香港硕士申请需要几封推荐信？
+outside	-	雅思口语考试如何报名？
+outside	-	哪个球队拿到了世界杯冠军？
+outside	-	如何训练一个图像分类模型？
+outside	-	银行家算法的发明者是哪一年出生的？
+outside	-	TCP 三次握手对应哪些 RFC 编号？
+outside	-	Python 如何画出正态分布曲线？

@@ -1,0 +1,121 @@
+﻿method,group,query,gold,rank,accepted,ms,retrieved
+bm25,direct,死锁的四个必要条件是什么？,死锁与必要条件,1,True,0.1109,死锁与必要条件 | 死锁与必要条件 | 银行家算法 | 循环队列判满 | 循环队列判满
+bm25,direct,缺页中断后会重新执行原来那条指令吗？,缺页中断,1,True,0.104,缺页中断 | 缺页中断 | TLB 与页表 | CPU 执行时间 | CPU 执行时间
+bm25,direct,哪个页面置换算法可能出现 Belady 异常？,页面置换与 Belady 异常,1,True,0.1116,页面置换与 Belady 异常 | 页面置换与 Belady 异常 | 缺页中断 | 缺页中断 | 银行家算法
+bm25,direct,时间片轮转调度中时间片太短有什么坏处？,时间片轮转调度,1,True,0.1021,时间片轮转调度 | 时间片轮转调度 | 进程与线程 | DNS 解析 | TLB 与页表
+bm25,direct,Cache 的组索引和块内偏移位数怎么算？,Cache 地址划分,1,True,0.0991,Cache 地址划分 | Cache 地址划分 | 虚拟内存与分页 | 文件索引分配 | Cache 的局部性
+bm25,direct,TLB 未命中是否必然缺页？,TLB 与页表,1,True,0.0758,TLB 与页表 | TLB 与页表 | DNS 解析 | 写回与直写 | 缺页中断
+bm25,direct,如何判断补码加法溢出？,补码与溢出,1,True,0.0554,补码与溢出 | 补码与溢出 | TCP 流量控制 | TCP 流量控制
+bm25,direct,DMA 传送怎样减轻 CPU 负担？,DMA 传送,1,True,0.0377,DMA 传送 | DMA 传送 | CPU 执行时间 | CPU 执行时间 | 进程与线程
+bm25,direct,循环队列判满的表达式是什么？,循环队列判满,1,True,0.0829,循环队列判满 | 循环队列判满 | 时间片轮转调度 | 时间片轮转调度 | 死锁与必要条件
+bm25,direct,广度优先遍历用哪种数据结构？,广度优先遍历,1,True,0.0958,广度优先遍历 | 深度优先遍历 | 深度优先遍历 | Cache 的局部性 | 最长前缀匹配
+bm25,direct,KMP 失配时主串指针需要回退吗？,KMP 字符串匹配,1,True,0.0797,KMP 字符串匹配 | 最长前缀匹配 | 流水线的数据冒险 | 缺页中断 | 互斥与信号量
+bm25,direct,归并排序如何保证稳定性？,归并排序,1,True,0.0676,归并排序 | 快速排序 | 快速排序 | 拓扑排序 | Dijkstra 最短路径
+bm25,direct,TCP 第三次握手的作用是什么？,TCP 三次握手,1,True,0.0804,TCP 三次握手 | TCP 三次握手 | UDP 与 TCP | TCP 流量控制 | TIME_WAIT 状态
+bm25,direct,TCP 流量控制里的 rwnd 是什么？,TCP 流量控制,1,True,0.075,TCP 流量控制 | TCP 拥塞控制 | TCP 流量控制 | TCP 三次握手 | UDP 与 TCP
+bm25,direct,DNS 解析的结果能缓存多久？,DNS 解析,1,True,0.571,DNS 解析 | DNS 解析 | ARP 地址解析 | 补码与溢出 | ARP 地址解析
+bm25,direct,跨网段访问时 ARP 要查询谁？,ARP 地址解析,1,True,0.094,ARP 地址解析 | ARP 地址解析 | TLB 与页表 | Cache 的局部性 | DNS 解析
+bm25,paraphrase,多个进程互相占用对方需要的资源，导致所有进程都无法继续执行，这是什么现象？,死锁与必要条件,1,True,0.2679,死锁与必要条件 | 银行家算法 | 互斥与信号量 | 拓扑排序 | 缺页中断
+bm25,paraphrase,找不到让所有任务依次拿到资源的顺序，就一定互相卡住了吗？,银行家算法,1,True,0.2273,银行家算法 | 拓扑排序 | DNS 解析 | TLB 与页表 | 死锁与必要条件
+bm25,paraphrase,同一个进程里哪些内存是共用的，谁有独立的栈？,进程与线程,1,True,0.2512,进程与线程 | 进程与线程 | TLB 与页表 | 缺页中断 | 快速排序
+bm25,paraphrase,有界缓冲里的三个计数器开始时各设多少？,生产者与消费者,1,True,0.1966,生产者与消费者 | 进程与线程 | 进程与线程 | TCP 流量控制 | TCP 流量控制
+bm25,paraphrase,为什么顺序扫描数组往往比大步跳着读更快？,Cache 的局部性,5,False,0.1305,时间片轮转调度 | CPU 执行时间 | 流水线的数据冒险 | UDP 与 TCP | Cache 的局部性
+bm25,paraphrase,读完内存马上用这个值，有旁路为何还得等一拍？,流水线的数据冒险,0,False,0.2927,TLB 与页表 | 大端与小端 | 缺页中断 | TLB 与页表 | 虚拟内存与分页
+bm25,paraphrase,最低有效字节存在最小地址属于哪一种排列？,大端与小端,1,True,0.2488,大端与小端 | Cache 地址划分 | 最小生成树 | Cache 地址划分 | DNS 解析
+bm25,paraphrase,缓存行被改过，什么时候才送到下一层？,写回与直写,1,True,0.1744,写回与直写 | ARP 地址解析 | DNS 解析 | 循环队列判满 | DNS 解析
+bm25,paraphrase,边的代价可以小于零时，贪心地确定距离还可靠吗？,Dijkstra 最短路径,1,True,0.2039,Dijkstra 最短路径 | Dijkstra 最短路径 | 流水线的控制冒险 | UDP 与 TCP | 广度优先遍历
+bm25,paraphrase,有先修关系的一组课怎么判断能不能排完？,拓扑排序,0,False,0.1076,补码与溢出 | 最长前缀匹配 | 死锁与必要条件 | 银行家算法 | 传输时延与传播时延
+bm25,paraphrase,为什么构造最优二叉树每轮要先取两个最轻的节点？,哈夫曼树,1,True,0.1079,哈夫曼树 | 缺页中断 | TCP 流量控制 | 归并排序 | 文件索引分配
+bm25,paraphrase,每次选到最小元素当枢轴时，运行时间会退化成多少？,快速排序,2,True,0.1273,最小生成树 | 快速排序 | CPU 执行时间 | CPU 执行时间 | Dijkstra 最短路径
+bm25,paraphrase,主动断开连接后为什么还要等两倍报文生存期？,TIME_WAIT 状态,1,True,0.1018,TIME_WAIT 状态 | TIME_WAIT 状态 | HTTP 持久连接 | HTTP 持久连接 | TCP 三次握手
+bm25,paraphrase,一台路由器有好几条记录都能到目的地址，该挑哪条？,最长前缀匹配,1,True,0.1272,最长前缀匹配 | 文件索引分配 | ARP 地址解析 | Cache 地址划分 | 虚拟内存与分页
+bm25,paraphrase,把带宽翻倍会让信号在光纤里跑得更快吗？,传输时延与传播时延,1,True,0.0649,传输时延与传播时延 | 互斥与信号量 | 互斥与信号量 | CPU 执行时间 | TCP 拥塞控制
+bm25,paraphrase,哪种传输协议能保留一条消息的边界？,UDP 与 TCP,1,True,0.095,UDP 与 TCP | 传输时延与传播时延 | 最小生成树 | DMA 传送 | HTTP 持久连接
+bm25,outside,郑州明天的天气如何？,-,0,False,0.0424,
+bm25,outside,香港硕士申请需要几封推荐信？,-,0,False,0.0441,互斥与信号量 | 流水线的数据冒险 | 缺页中断 | 互斥与信号量 | UDP 与 TCP
+bm25,outside,雅思口语考试如何报名？,-,0,False,0.0209,
+bm25,outside,哪个球队拿到了世界杯冠军？,-,0,False,0.0393,TCP 三次握手
+bm25,outside,如何训练一个图像分类模型？,-,0,False,0.0517,进程与线程 | 深度优先遍历
+bm25,outside,银行家算法的发明者是哪一年出生的？,-,0,True,0.0988,银行家算法 | 银行家算法 | TCP 流量控制 | Dijkstra 最短路径 | Dijkstra 最短路径
+bm25,outside,TCP 三次握手对应哪些 RFC 编号？,-,0,True,0.055,TCP 三次握手 | TCP 三次握手 | ARP 地址解析 | ARP 地址解析 | UDP 与 TCP
+bm25,outside,Python 如何画出正态分布曲线？,-,0,False,0.0385,
+tfidf,direct,死锁的四个必要条件是什么？,死锁与必要条件,1,True,0.1019,死锁与必要条件 | 死锁与必要条件 | 银行家算法 | 循环队列判满 | 循环队列判满
+tfidf,direct,缺页中断后会重新执行原来那条指令吗？,缺页中断,1,True,0.1085,缺页中断 | 缺页中断 | TLB 与页表 | CPU 执行时间 | CPU 执行时间
+tfidf,direct,哪个页面置换算法可能出现 Belady 异常？,页面置换与 Belady 异常,1,True,0.1208,页面置换与 Belady 异常 | 页面置换与 Belady 异常 | 缺页中断 | 缺页中断 | TLB 与页表
+tfidf,direct,时间片轮转调度中时间片太短有什么坏处？,时间片轮转调度,1,True,0.1081,时间片轮转调度 | 时间片轮转调度 | CPU 执行时间 | 传输时延与传播时延 | 快速排序
+tfidf,direct,Cache 的组索引和块内偏移位数怎么算？,Cache 地址划分,1,True,0.1099,Cache 地址划分 | Cache 地址划分 | 虚拟内存与分页 | 文件索引分配 | Cache 的局部性
+tfidf,direct,TLB 未命中是否必然缺页？,TLB 与页表,1,True,0.0562,TLB 与页表 | TLB 与页表 | 缺页中断 | DNS 解析 | 缺页中断
+tfidf,direct,如何判断补码加法溢出？,补码与溢出,1,True,0.0582,补码与溢出 | 补码与溢出 | TCP 流量控制 | TCP 流量控制 | UDP 与 TCP
+tfidf,direct,DMA 传送怎样减轻 CPU 负担？,DMA 传送,1,True,0.0373,DMA 传送 | DMA 传送 | CPU 执行时间 | CPU 执行时间 | 进程与线程
+tfidf,direct,循环队列判满的表达式是什么？,循环队列判满,1,True,0.0894,循环队列判满 | 循环队列判满 | 时间片轮转调度 | 死锁与必要条件 | 时间片轮转调度
+tfidf,direct,广度优先遍历用哪种数据结构？,广度优先遍历,1,True,0.1015,广度优先遍历 | 深度优先遍历 | 深度优先遍历 | Cache 的局部性 | 最长前缀匹配
+tfidf,direct,KMP 失配时主串指针需要回退吗？,KMP 字符串匹配,1,True,0.0834,KMP 字符串匹配 | 互斥与信号量 | 缺页中断 | 流水线的数据冒险 | 最长前缀匹配
+tfidf,direct,归并排序如何保证稳定性？,归并排序,1,True,0.0716,归并排序 | 快速排序 | 快速排序 | UDP 与 TCP | 拓扑排序
+tfidf,direct,TCP 第三次握手的作用是什么？,TCP 三次握手,1,True,0.0838,TCP 三次握手 | TCP 三次握手 | UDP 与 TCP | TCP 流量控制 | TIME_WAIT 状态
+tfidf,direct,TCP 流量控制里的 rwnd 是什么？,TCP 流量控制,1,True,0.08,TCP 流量控制 | TCP 流量控制 | TCP 拥塞控制 | TCP 三次握手 | DMA 传送
+tfidf,direct,DNS 解析的结果能缓存多久？,DNS 解析,1,True,0.0963,DNS 解析 | DNS 解析 | ARP 地址解析 | 补码与溢出 | ARP 地址解析
+tfidf,direct,跨网段访问时 ARP 要查询谁？,ARP 地址解析,1,True,0.0761,ARP 地址解析 | ARP 地址解析 | TLB 与页表 | Cache 的局部性 | 缺页中断
+tfidf,paraphrase,多个进程互相占用对方需要的资源，导致所有进程都无法继续执行，这是什么现象？,死锁与必要条件,1,True,0.1722,死锁与必要条件 | 银行家算法 | 进程与线程 | 互斥与信号量 | 时间片轮转调度
+tfidf,paraphrase,找不到让所有任务依次拿到资源的顺序，就一定互相卡住了吗？,银行家算法,1,True,0.1416,银行家算法 | 拓扑排序 | DNS 解析 | 死锁与必要条件 | TLB 与页表
+tfidf,paraphrase,同一个进程里哪些内存是共用的，谁有独立的栈？,进程与线程,1,True,0.1293,进程与线程 | 进程与线程 | TLB 与页表 | HTTP 持久连接 | 缺页中断
+tfidf,paraphrase,有界缓冲里的三个计数器开始时各设多少？,生产者与消费者,1,True,0.121,生产者与消费者 | 进程与线程 | 进程与线程 | TCP 流量控制 | TCP 流量控制
+tfidf,paraphrase,为什么顺序扫描数组往往比大步跳着读更快？,Cache 的局部性,3,False,0.0825,CPU 执行时间 | 流水线的数据冒险 | Cache 的局部性 | 时间片轮转调度 | UDP 与 TCP
+tfidf,paraphrase,读完内存马上用这个值，有旁路为何还得等一拍？,流水线的数据冒险,0,False,0.1096,TLB 与页表 | 大端与小端 | 虚拟内存与分页 | TLB 与页表 | 缺页中断
+tfidf,paraphrase,最低有效字节存在最小地址属于哪一种排列？,大端与小端,1,True,0.1267,大端与小端 | 最小生成树 | Cache 地址划分 | Cache 地址划分 | DNS 解析
+tfidf,paraphrase,缓存行被改过，什么时候才送到下一层？,写回与直写,1,True,0.1437,写回与直写 | ARP 地址解析 | DNS 解析 | 流水线的数据冒险 | DNS 解析
+tfidf,paraphrase,边的代价可以小于零时，贪心地确定距离还可靠吗？,Dijkstra 最短路径,1,True,0.1335,Dijkstra 最短路径 | Dijkstra 最短路径 | 流水线的控制冒险 | UDP 与 TCP | 广度优先遍历
+tfidf,paraphrase,有先修关系的一组课怎么判断能不能排完？,拓扑排序,0,False,0.1146,银行家算法 | 补码与溢出 | 最长前缀匹配 | 死锁与必要条件 | 传输时延与传播时延
+tfidf,paraphrase,为什么构造最优二叉树每轮要先取两个最轻的节点？,哈夫曼树,1,True,0.1163,哈夫曼树 | 缺页中断 | 归并排序 | TCP 流量控制 | 文件索引分配
+tfidf,paraphrase,每次选到最小元素当枢轴时，运行时间会退化成多少？,快速排序,2,True,0.132,最小生成树 | 快速排序 | 最小生成树 | CPU 执行时间 | 时间片轮转调度
+tfidf,paraphrase,主动断开连接后为什么还要等两倍报文生存期？,TIME_WAIT 状态,1,True,0.1051,TIME_WAIT 状态 | TIME_WAIT 状态 | HTTP 持久连接 | HTTP 持久连接 | CPU 执行时间
+tfidf,paraphrase,一台路由器有好几条记录都能到目的地址，该挑哪条？,最长前缀匹配,1,True,0.1341,最长前缀匹配 | ARP 地址解析 | 文件索引分配 | Cache 地址划分 | DNS 解析
+tfidf,paraphrase,把带宽翻倍会让信号在光纤里跑得更快吗？,传输时延与传播时延,1,True,0.0692,传输时延与传播时延 | 互斥与信号量 | 互斥与信号量 | TCP 拥塞控制 | CPU 执行时间
+tfidf,paraphrase,哪种传输协议能保留一条消息的边界？,UDP 与 TCP,1,True,0.1028,UDP 与 TCP | 传输时延与传播时延 | DMA 传送 | DMA 传送 | 最小生成树
+tfidf,outside,郑州明天的天气如何？,-,0,False,0.0543,UDP 与 TCP | 流水线的数据冒险 | 补码与溢出 | 补码与溢出 | 流水线的数据冒险
+tfidf,outside,香港硕士申请需要几封推荐信？,-,0,False,0.045,互斥与信号量 | 流水线的数据冒险 | 互斥与信号量 | 缺页中断 | 流水线的数据冒险
+tfidf,outside,雅思口语考试如何报名？,-,0,False,0.0259,UDP 与 TCP | TCP 流量控制 | TIME_WAIT 状态 | DNS 解析 | Dijkstra 最短路径
+tfidf,outside,哪个球队拿到了世界杯冠军？,-,0,False,0.0485,TCP 三次握手 | 循环队列判满 | 循环队列判满 | 时间片轮转调度 | 生产者与消费者
+tfidf,outside,如何训练一个图像分类模型？,-,0,False,0.0578,进程与线程 | 深度优先遍历 | 拓扑排序 | UDP 与 TCP | KMP 字符串匹配
+tfidf,outside,银行家算法的发明者是哪一年出生的？,-,0,True,0.1096,银行家算法 | 银行家算法 | TCP 流量控制 | Dijkstra 最短路径 | Dijkstra 最短路径
+tfidf,outside,TCP 三次握手对应哪些 RFC 编号？,-,0,True,0.0553,TCP 三次握手 | TCP 三次握手 | ARP 地址解析 | ARP 地址解析 | UDP 与 TCP
+tfidf,outside,Python 如何画出正态分布曲线？,-,0,False,0.0508,进程与线程 | UDP 与 TCP | 进程与线程 | Dijkstra 最短路径 | Dijkstra 最短路径
+hybrid,direct,死锁的四个必要条件是什么？,死锁与必要条件,1,True,0.1125,死锁与必要条件 | 死锁与必要条件 | 银行家算法 | 循环队列判满 | 循环队列判满
+hybrid,direct,缺页中断后会重新执行原来那条指令吗？,缺页中断,1,True,0.1185,缺页中断 | 缺页中断 | TLB 与页表 | CPU 执行时间 | CPU 执行时间
+hybrid,direct,哪个页面置换算法可能出现 Belady 异常？,页面置换与 Belady 异常,1,True,0.1295,页面置换与 Belady 异常 | 页面置换与 Belady 异常 | 缺页中断 | 缺页中断 | 银行家算法
+hybrid,direct,时间片轮转调度中时间片太短有什么坏处？,时间片轮转调度,1,True,0.1204,时间片轮转调度 | 时间片轮转调度 | CPU 执行时间 | 进程与线程 | 传输时延与传播时延
+hybrid,direct,Cache 的组索引和块内偏移位数怎么算？,Cache 地址划分,1,True,0.1199,Cache 地址划分 | Cache 地址划分 | 虚拟内存与分页 | 文件索引分配 | Cache 的局部性
+hybrid,direct,TLB 未命中是否必然缺页？,TLB 与页表,1,True,0.0705,TLB 与页表 | TLB 与页表 | DNS 解析 | 缺页中断 | 写回与直写
+hybrid,direct,如何判断补码加法溢出？,补码与溢出,1,True,0.0692,补码与溢出 | 补码与溢出 | TCP 流量控制 | TCP 流量控制 | UDP 与 TCP
+hybrid,direct,DMA 传送怎样减轻 CPU 负担？,DMA 传送,1,True,0.0453,DMA 传送 | DMA 传送 | CPU 执行时间 | CPU 执行时间 | 进程与线程
+hybrid,direct,循环队列判满的表达式是什么？,循环队列判满,1,True,0.1025,循环队列判满 | 循环队列判满 | 时间片轮转调度 | 死锁与必要条件 | 时间片轮转调度
+hybrid,direct,广度优先遍历用哪种数据结构？,广度优先遍历,1,True,0.1163,广度优先遍历 | 深度优先遍历 | 深度优先遍历 | Cache 的局部性 | 最长前缀匹配
+hybrid,direct,KMP 失配时主串指针需要回退吗？,KMP 字符串匹配,1,True,0.0979,KMP 字符串匹配 | 互斥与信号量 | 最长前缀匹配 | 缺页中断 | 流水线的数据冒险
+hybrid,direct,归并排序如何保证稳定性？,归并排序,1,True,0.0853,归并排序 | 快速排序 | 快速排序 | 拓扑排序 | UDP 与 TCP
+hybrid,direct,TCP 第三次握手的作用是什么？,TCP 三次握手,1,True,0.0976,TCP 三次握手 | TCP 三次握手 | UDP 与 TCP | TCP 流量控制 | TIME_WAIT 状态
+hybrid,direct,TCP 流量控制里的 rwnd 是什么？,TCP 流量控制,1,True,0.0938,TCP 流量控制 | TCP 流量控制 | TCP 拥塞控制 | TCP 三次握手 | DMA 传送
+hybrid,direct,DNS 解析的结果能缓存多久？,DNS 解析,1,True,0.111,DNS 解析 | DNS 解析 | ARP 地址解析 | 补码与溢出 | ARP 地址解析
+hybrid,direct,跨网段访问时 ARP 要查询谁？,ARP 地址解析,1,True,0.0911,ARP 地址解析 | ARP 地址解析 | TLB 与页表 | Cache 的局部性 | 缺页中断
+hybrid,paraphrase,多个进程互相占用对方需要的资源，导致所有进程都无法继续执行，这是什么现象？,死锁与必要条件,1,True,0.2003,死锁与必要条件 | 银行家算法 | 互斥与信号量 | 缺页中断 | 进程与线程
+hybrid,paraphrase,找不到让所有任务依次拿到资源的顺序，就一定互相卡住了吗？,银行家算法,1,True,0.1545,银行家算法 | 拓扑排序 | DNS 解析 | 死锁与必要条件 | TLB 与页表
+hybrid,paraphrase,同一个进程里哪些内存是共用的，谁有独立的栈？,进程与线程,1,True,0.1519,进程与线程 | 进程与线程 | TLB 与页表 | 缺页中断 | HTTP 持久连接
+hybrid,paraphrase,有界缓冲里的三个计数器开始时各设多少？,生产者与消费者,1,True,0.1395,生产者与消费者 | 进程与线程 | 进程与线程 | TCP 流量控制 | TCP 流量控制
+hybrid,paraphrase,为什么顺序扫描数组往往比大步跳着读更快？,Cache 的局部性,4,False,0.0978,CPU 执行时间 | 时间片轮转调度 | 流水线的数据冒险 | Cache 的局部性 | UDP 与 TCP
+hybrid,paraphrase,读完内存马上用这个值，有旁路为何还得等一拍？,流水线的数据冒险,0,False,0.126,TLB 与页表 | 大端与小端 | 缺页中断 | 虚拟内存与分页 | TLB 与页表
+hybrid,paraphrase,最低有效字节存在最小地址属于哪一种排列？,大端与小端,1,True,0.1485,大端与小端 | 最小生成树 | Cache 地址划分 | Cache 地址划分 | DNS 解析
+hybrid,paraphrase,缓存行被改过，什么时候才送到下一层？,写回与直写,1,True,0.1229,写回与直写 | ARP 地址解析 | DNS 解析 | 循环队列判满 | DNS 解析
+hybrid,paraphrase,边的代价可以小于零时，贪心地确定距离还可靠吗？,Dijkstra 最短路径,1,True,0.1456,Dijkstra 最短路径 | Dijkstra 最短路径 | 流水线的控制冒险 | UDP 与 TCP | 广度优先遍历
+hybrid,paraphrase,有先修关系的一组课怎么判断能不能排完？,拓扑排序,0,False,0.1246,补码与溢出 | 银行家算法 | 最长前缀匹配 | 死锁与必要条件 | 传输时延与传播时延
+hybrid,paraphrase,为什么构造最优二叉树每轮要先取两个最轻的节点？,哈夫曼树,1,True,0.1297,哈夫曼树 | 缺页中断 | 归并排序 | TCP 流量控制 | 文件索引分配
+hybrid,paraphrase,每次选到最小元素当枢轴时，运行时间会退化成多少？,快速排序,2,True,0.1495,最小生成树 | 快速排序 | CPU 执行时间 | CPU 执行时间 | 最小生成树
+hybrid,paraphrase,主动断开连接后为什么还要等两倍报文生存期？,TIME_WAIT 状态,1,True,0.1211,TIME_WAIT 状态 | TIME_WAIT 状态 | HTTP 持久连接 | HTTP 持久连接 | CPU 执行时间
+hybrid,paraphrase,一台路由器有好几条记录都能到目的地址，该挑哪条？,最长前缀匹配,1,True,0.1541,最长前缀匹配 | 文件索引分配 | ARP 地址解析 | Cache 地址划分 | 虚拟内存与分页
+hybrid,paraphrase,把带宽翻倍会让信号在光纤里跑得更快吗？,传输时延与传播时延,1,True,0.0814,传输时延与传播时延 | 互斥与信号量 | 互斥与信号量 | CPU 执行时间 | TCP 拥塞控制
+hybrid,paraphrase,哪种传输协议能保留一条消息的边界？,UDP 与 TCP,1,True,0.1184,UDP 与 TCP | 传输时延与传播时延 | DMA 传送 | 最小生成树 | DMA 传送
+hybrid,outside,郑州明天的天气如何？,-,0,False,0.068,UDP 与 TCP | 流水线的数据冒险 | 补码与溢出 | 补码与溢出 | 流水线的数据冒险
+hybrid,outside,香港硕士申请需要几封推荐信？,-,0,False,0.063,互斥与信号量 | 流水线的数据冒险 | 缺页中断 | 互斥与信号量 | UDP 与 TCP
+hybrid,outside,雅思口语考试如何报名？,-,0,False,0.0333,UDP 与 TCP | TCP 流量控制 | TIME_WAIT 状态 | DNS 解析 | Dijkstra 最短路径
+hybrid,outside,哪个球队拿到了世界杯冠军？,-,0,False,0.0635,TCP 三次握手 | 循环队列判满 | 循环队列判满 | 时间片轮转调度 | 生产者与消费者
+hybrid,outside,如何训练一个图像分类模型？,-,0,False,0.0702,进程与线程 | 深度优先遍历 | 拓扑排序 | UDP 与 TCP | KMP 字符串匹配
+hybrid,outside,银行家算法的发明者是哪一年出生的？,-,0,True,0.1213,银行家算法 | 银行家算法 | TCP 流量控制 | Dijkstra 最短路径 | Dijkstra 最短路径
+hybrid,outside,TCP 三次握手对应哪些 RFC 编号？,-,0,True,0.0698,TCP 三次握手 | TCP 三次握手 | ARP 地址解析 | ARP 地址解析 | UDP 与 TCP
+hybrid,outside,Python 如何画出正态分布曲线？,-,0,False,0.06,进程与线程 | UDP 与 TCP | 进程与线程 | Dijkstra 最短路径 | Dijkstra 最短路径

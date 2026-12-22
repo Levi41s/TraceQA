@@ -1,0 +1,101 @@
+{
+  "chunks": 66,
+  "size": 72,
+  "overlap": 16,
+  "methods": [
+    {
+      "mode": "bm25",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.90625,
+      "r5": 0.9375,
+      "mrr": 0.896875,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 6,
+      "missed": 3,
+      "median": 0.09755
+    },
+    {
+      "mode": "tfidf",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.9375,
+      "r5": 0.9375,
+      "mrr": 0.9010416666666666,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 6,
+      "missed": 3,
+      "median": 0.10965
+    },
+    {
+      "mode": "hybrid",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.90625,
+      "r5": 0.9375,
+      "mrr": 0.8984375,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 6,
+      "missed": 3,
+      "median": 0.12335
+    },
+    {
+      "mode": "dense",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.875,
+      "r5": 0.96875,
+      "mrr": 0.896875,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 6,
+      "missed": 3,
+      "median": 3.70205
+    },
+    {
+      "mode": "bge",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.90625,
+      "r3": 0.9375,
+      "r5": 0.9375,
+      "mrr": 0.921875,
+      "direct": 1,
+      "paraphrase": 0.8125,
+      "reject": 6,
+      "missed": 3,
+      "median": 3.6416500000000003
+    },
+    {
+      "mode": "rerank",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.9375,
+      "r3": 0.9375,
+      "r5": 0.9375,
+      "mrr": 0.9375,
+      "direct": 1,
+      "paraphrase": 0.875,
+      "reject": 7,
+      "missed": 5,
+      "median": 32.63055
+    }
+  ],
+  "runtime": {
+    "device": "cuda",
+    "hardware": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "dtype": "fp16",
+    "torch": "2.11.0+cu128",
+    "transformers": "5.17.0",
+    "faiss": "1.13.2",
+    "embedding": "BAAI/bge-small-zh-v1.5",
+    "reranker": "BAAI/bge-reranker-base"
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "chunks": 40,
+  "size": 420,
+  "overlap": 64,
+  "methods": [
+    {
+      "mode": "bm25",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.90625,
+      "r5": 0.90625,
+      "mrr": 0.890625,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 0.0816
+    },
+    {
+      "mode": "tfidf",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.9375,
+      "r5": 0.96875,
+      "mrr": 0.9072916666666667,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 0.0817
+    },
+    {
+      "mode": "hybrid",
+      "n": 32,
+      "outside": 8,
+      "r1": 0.875,
+      "r3": 0.90625,
+      "r5": 0.96875,
+      "mrr": 0.903125,
+      "direct": 1,
+      "paraphrase": 0.75,
+      "reject": 5,
+      "missed": 3,
+      "median": 0.0892
+    }
+  ]
+}
